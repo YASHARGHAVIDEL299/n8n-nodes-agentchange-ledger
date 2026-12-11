@@ -1,4 +1,4 @@
-﻿# n8n-nodes-agentchange-ledger
+# n8n-nodes-agentchange-ledger
 
 Community node for AgentChange Ledger: a deterministic change-control
 layer for AI agents and n8n workflows. Decides ALLOW / DENY /
@@ -28,7 +28,7 @@ under NDA for commercial discussions. Contact: yashat773@gmail.com.
 
 ## License
 
-BUSL-1.1 — see LICENSE.
+BUSL-1.1 � see LICENSE.
 
 ## Disclosures
 
